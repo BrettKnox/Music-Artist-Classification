@@ -320,6 +320,7 @@ Replace `url`, `note`, and `title` with your venue / preprint when available:
     ~~^~^~^~^~^~^~||~^~^~^~^~^~^~~
 </pre>
 
+
 ```mermaid
 %%{init: {'theme':'dark','themeVariables': {'primaryColor':'#1a0a0e','primaryTextColor':'#ff6b8a','lineColor':'#7ec8e3'}}}%%
 mindmap
